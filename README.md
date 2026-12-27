@@ -1,1 +1,1 @@
-A Project mentioning all REST related configurations
+A praaject mentioning awll REST remated configurations
